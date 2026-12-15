@@ -81,7 +81,7 @@ services:
   mailpit:
     # Pinned to a release at least 7 days old, matching the dependency
     # quarantine in pnpm-workspace.yaml.
-    image: axllent/mailpit:v1.31.4
+    image: axllent/mailpit:v1.34.1
     restart: unless-stopped
     ports:
       - "127.0.0.1:8025:8025" # Web UI + REST API
@@ -102,7 +102,7 @@ services:
   # cover that). Not published to the host; nothing there needs it.
   stripe-mock:
     # Pinned to a release at least 7 days old, as Mailpit above.
-    image: stripe/stripe-mock:v0.206.0
+    image: stripe/stripe-mock:v0.207.0
     restart: unless-stopped
 
 volumes:
